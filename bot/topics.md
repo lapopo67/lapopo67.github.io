@@ -3,7 +3,6 @@
 Focus: oral and dental care. Publish oral-care topics first; general topics only when the oral-care queue is empty.
 
 ## Queue
-- best-interdental-brushes | personal-care | Best Interdental Brushes
 - best-tongue-scraper | personal-care | Best Tongue Scraper
 - best-uv-toothbrush-sanitizer | personal-care | Best Toothbrush Sanitizer
 - best-night-guard-for-teeth-grinding | personal-care | Best Night Guard for Teeth Grinding
@@ -34,3 +33,4 @@ Focus: oral and dental care. Publish oral-care topics first; general topics only
 - best-kids-electric-toothbrush | personal-care | 2026-11-28
 - best-cordless-water-flosser-for-travel | personal-care | 2026-11-29
 - best-toothbrush-for-braces | personal-care | 2026-11-30
+- best-interdental-brushes | personal-care | 2026-12-01
