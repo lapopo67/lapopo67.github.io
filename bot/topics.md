@@ -3,8 +3,6 @@
 Focus: oral and dental care. Publish oral-care topics first; general topics only when the oral-care queue is empty.
 
 ## Queue
-- best-uv-toothbrush-sanitizer | personal-care | Best Toothbrush Sanitizer
-- best-night-guard-for-teeth-grinding | personal-care | Best Night Guard for Teeth Grinding
 - best-denture-cleaner | personal-care | Best Denture Cleaner
 - best-fluoride-toothpaste | personal-care | Best Fluoride Toothpaste
 - best-toothpaste-for-sensitive-teeth | personal-care | Best Toothpaste for Sensitive Teeth
@@ -20,6 +18,7 @@ Focus: oral and dental care. Publish oral-care topics first; general topics only
 - best-water-flosser-vs-floss | personal-care | Water Flosser vs. String Floss: Which Is Better?
 - best-electric-toothbrush-for-implants | personal-care | Best Electric Toothbrush for Dental Implants and Bridges
 - best-retainer-cleaner | personal-care | Best Retainer and Aligner Cleaner
+- best-uv-toothbrush-sanitizer | personal-care | Best Toothbrush Sanitizer (deferred 2026-12-03: only one reputable recent review found)
 
 ## Published
 - best-wireless-earbuds-under-100 | electronics | 2026-11-23
@@ -34,3 +33,4 @@ Focus: oral and dental care. Publish oral-care topics first; general topics only
 - best-toothbrush-for-braces | personal-care | 2026-11-30
 - best-interdental-brushes | personal-care | 2026-12-01
 - best-tongue-scraper | personal-care | 2026-12-02
+- best-night-guard-for-teeth-grinding | personal-care | 2026-12-03
