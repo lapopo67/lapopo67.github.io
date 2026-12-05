@@ -3,7 +3,6 @@
 Focus: oral and dental care. Publish oral-care topics first; general topics only when the oral-care queue is empty.
 
 ## Queue
-- best-fluoride-toothpaste | personal-care | Best Fluoride Toothpaste
 - best-toothpaste-for-sensitive-teeth | personal-care | Best Toothpaste for Sensitive Teeth
 - best-mouthwash | personal-care | Best Mouthwash
 - best-floss-picks | personal-care | Best Floss Picks
@@ -34,3 +33,4 @@ Focus: oral and dental care. Publish oral-care topics first; general topics only
 - best-tongue-scraper | personal-care | 2026-12-02
 - best-night-guard-for-teeth-grinding | personal-care | 2026-12-03
 - best-denture-cleaner | personal-care | 2026-12-04
+- best-fluoride-toothpaste | personal-care | 2026-12-05
