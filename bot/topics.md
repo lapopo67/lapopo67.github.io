@@ -3,7 +3,6 @@
 Focus: oral and dental care. Publish oral-care topics first; general topics only when the oral-care queue is empty.
 
 ## Queue
-- best-mouthwash | personal-care | Best Mouthwash
 - best-floss-picks | personal-care | Best Floss Picks
 - best-electric-toothbrush-under-50 | personal-care | Best Electric Toothbrush Under $50
 - best-oral-b-electric-toothbrush | personal-care | Best Oral-B Electric Toothbrush (Every Model Compared)
@@ -34,3 +33,4 @@ Focus: oral and dental care. Publish oral-care topics first; general topics only
 - best-denture-cleaner | personal-care | 2026-12-04
 - best-fluoride-toothpaste | personal-care | 2026-12-05
 - best-toothpaste-for-sensitive-teeth | personal-care | 2026-12-06
+- best-mouthwash | personal-care | 2026-12-07
