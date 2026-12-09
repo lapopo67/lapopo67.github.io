@@ -3,7 +3,6 @@
 Focus: oral and dental care. Publish oral-care topics first; general topics only when the oral-care queue is empty.
 
 ## Queue
-- best-electric-toothbrush-under-50 | personal-care | Best Electric Toothbrush Under $50
 - best-oral-b-electric-toothbrush | personal-care | Best Oral-B Electric Toothbrush (Every Model Compared)
 - best-philips-sonicare-toothbrush | personal-care | Best Philips Sonicare Toothbrush (Every Model Compared)
 - best-teeth-whitening-kit-led | personal-care | Best LED Teeth Whitening Kit
@@ -34,3 +33,4 @@ Focus: oral and dental care. Publish oral-care topics first; general topics only
 - best-toothpaste-for-sensitive-teeth | personal-care | 2026-12-06
 - best-mouthwash | personal-care | 2026-12-07
 - best-floss-picks | personal-care | 2026-12-08
+- best-electric-toothbrush-under-50 | personal-care | 2026-12-09
