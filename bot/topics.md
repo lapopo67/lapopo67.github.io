@@ -3,7 +3,6 @@
 Focus: oral and dental care. Publish oral-care topics first; general topics only when the oral-care queue is empty.
 
 ## Queue
-- best-toothbrush-replacement-heads | personal-care | Best Replacement Brush Heads
 - best-travel-toothbrush | personal-care | Best Travel Electric Toothbrush
 - best-dental-floss | personal-care | Best Dental Floss
 - best-water-flosser-vs-floss | personal-care | Water Flosser vs. String Floss: Which Is Better?
@@ -34,3 +33,4 @@ Focus: oral and dental care. Publish oral-care topics first; general topics only
 - best-oral-b-electric-toothbrush | personal-care | 2026-12-10
 - best-philips-sonicare-toothbrush | personal-care | 2026-12-11
 - best-teeth-whitening-kit-led | personal-care | 2026-12-12
+- best-toothbrush-replacement-heads | personal-care | 2026-12-13
