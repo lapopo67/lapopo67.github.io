@@ -3,7 +3,6 @@
 Focus: oral and dental care. Publish oral-care topics first; general topics only when the oral-care queue is empty.
 
 ## Queue
-- best-electric-toothbrush-for-implants | personal-care | Best Electric Toothbrush for Dental Implants and Bridges
 - best-retainer-cleaner | personal-care | Best Retainer and Aligner Cleaner
 - best-uv-toothbrush-sanitizer | personal-care | Best Toothbrush Sanitizer (deferred 2026-12-03: only one reputable recent review found)
 
@@ -34,3 +33,4 @@ Focus: oral and dental care. Publish oral-care topics first; general topics only
 - best-travel-toothbrush | personal-care | 2026-12-14
 - best-dental-floss | personal-care | 2026-12-15
 - best-water-flosser-vs-floss | personal-care | 2026-12-16
+- best-electric-toothbrush-for-implants | personal-care | 2026-12-17
