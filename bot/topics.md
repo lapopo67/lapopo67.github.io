@@ -3,7 +3,6 @@
 Focus: oral and dental care. Publish oral-care topics first; general topics only when the oral-care queue is empty.
 
 ## Queue
-- best-retainer-cleaner | personal-care | Best Retainer and Aligner Cleaner
 - best-uv-toothbrush-sanitizer | personal-care | Best Toothbrush Sanitizer (deferred 2026-12-03: only one reputable recent review found)
 
 ## Published
@@ -34,3 +33,4 @@ Focus: oral and dental care. Publish oral-care topics first; general topics only
 - best-dental-floss | personal-care | 2026-12-15
 - best-water-flosser-vs-floss | personal-care | 2026-12-16
 - best-electric-toothbrush-for-implants | personal-care | 2026-12-17
+- best-retainer-cleaner | personal-care | 2026-12-18
