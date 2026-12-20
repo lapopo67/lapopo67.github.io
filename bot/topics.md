@@ -35,3 +35,4 @@ Focus: oral and dental care. Publish oral-care topics first; general topics only
 - best-electric-toothbrush-for-implants | personal-care | 2026-12-17
 - best-retainer-cleaner | personal-care | 2026-12-18
 - best-whitening-toothpaste | personal-care | 2026-12-19
+- best-manual-toothbrush | personal-care | 2026-12-20
