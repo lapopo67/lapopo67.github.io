@@ -3,7 +3,7 @@
 Focus: oral and dental care. Publish oral-care topics first; general topics only when the oral-care queue is empty.
 
 ## Queue
-- best-uv-toothbrush-sanitizer | personal-care | Best Toothbrush Sanitizer (deferred 2026-12-03, 2026-12-19, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-27, 2026-12-28, 2026-12-29, 2026-12-30 and 2026-12-31: no reputable recent independent reviews found)
+- best-uv-toothbrush-sanitizer | personal-care | Best Toothbrush Sanitizer (deferred 2026-12-03, 2026-12-19, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-27, 2026-12-28, 2026-12-29, 2026-12-30, 2026-12-31 and 2027-01-01: no reputable recent independent reviews found)
 
 ## Published
 - best-wireless-earbuds-under-100 | electronics | 2026-11-23
@@ -44,3 +44,4 @@ Focus: oral and dental care. Publish oral-care topics first; general topics only
 - best-hair-dryer | personal-care | 2026-12-29 (general topic: oral-care queue empty)
 - best-hair-straightener | personal-care | 2026-12-30 (general topic: oral-care queue empty)
 - best-curling-iron | personal-care | 2026-12-31 (general topic: oral-care queue empty)
+- best-hot-air-brush | personal-care | 2027-01-01 (general topic: oral-care queue empty)
